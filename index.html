@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Typenihon: Learn Japanese | Dukungan &amp; Support</title>
+  <link rel="icon" href="/typenihon-app-icon-left.png">
+  <style>
+    :root { --ink: #142741; --blue: #2255ce; --paper: #fffaf0; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100svh; display: grid; place-items: center;
+      padding: 28px 20px; color: var(--ink); font: 1.05rem/1.55 "Trebuchet MS", sans-serif;
+      background: radial-gradient(#d8e2f6 1px, transparent 1.5px) 0 0 / 16px 16px, #f3f7ff;
+    }
+    main { width: min(100%, 36rem); min-width: 0; }
+    header { display: flex; align-items: center; gap: 16px; }
+    img { width: clamp(56px, 15vw, 88px); height: auto; image-rendering: pixelated; }
+    h1 { font-size: clamp(1.7rem, 8vw, 3.7rem); line-height: 1; letter-spacing: -.045em; margin: 0; }
+    small { font: bold .8rem/1.5 monospace; color: var(--blue); letter-spacing: .08em; }
+    section {
+      background: var(--paper); border: 3px solid; box-shadow: 5px 5px var(--ink);
+      margin: 24px 0; padding: clamp(16px, 5vw, 32px);
+    }
+    p { margin: 0 0 1em; }
+    p[lang] { color: #49566b; }
+    a { color: var(--blue); text-underline-offset: 4px; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid #d54622; outline-offset: 4px; }
+    section a { display: block; background: var(--blue); padding: 12px; color: white; text-align: center; font-weight: bold; }
+    nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .94rem; }
+    nav a { padding: 8px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="/typenihon-app-icon-left.png" width="88" height="88" alt="">
+      <div><h1>Typenihon</h1><small lang="en">LEARN JAPANESE</small></div>
+    </header>
+    <section>
+      <p>Belajar bahasa Jepang lewat permainan mengetik, kuis, dan percakapan bersama Haru.</p>
+      <p lang="en">Practice Japanese with typing games, quizzes, and conversations with Haru.</p>
+      <strong>Dukungan / <span lang="en">Support</span></strong>
+      <a href="mailto:typenihon.support@gmail.com">typenihon.support@gmail.com</a>
+    </section>
+    <nav aria-label="Informasi akun">
+      <a href="/typenihon-legal/#privasi">Privasi / <span lang="en">Privacy</span></a>
+      <a href="/typenihon-legal/#hapus-akun">Hapus akun / <span lang="en">Delete account</span></a>
+    </nav>
+  </main>
+</body>
+</html>
